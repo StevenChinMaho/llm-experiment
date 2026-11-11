@@ -1,0 +1,8 @@
+2026-11-05T10:53:06+08:00 啟動伺服器：-m /models/Qwen3.8-27B-UD-IQ4_XS.gguf -ngl 99 -c 32768 -fa on -np 1 -ctk q8_0 -ctv q8_0 --cache-ram 0 --jinja --no-reasoning-preserve --reasoning-budget 4096 -lv 4 --port 8080 -fit off
+2026-11-05T10:53:08+08:00 伺服器就緒：14378 MiB
+2026-11-05T12:50:00+08:00 收到中止訊號
+2026-11-05T12:50:01+08:00 END
+2026-11-06T13:52:47+08:00 啟動伺服器：-m /models/Qwen3.8-27B-UD-IQ4_XS.gguf -ngl 99 -c 32768 -fa on -np 1 -ctk q8_0 -ctv q8_0 --cache-ram 0 --jinja --no-reasoning-preserve --reasoning-budget 4096 -lv 4 --port 8080 -fit off
+2026-11-06T13:52:49+08:00 伺服器就緒：14378 MiB
+2026-11-06T14:32:47+08:00 ALL_DONE
+2026-11-06T14:32:48+08:00 END

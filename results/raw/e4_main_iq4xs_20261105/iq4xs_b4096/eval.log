@@ -1,0 +1,128 @@
+[1/76] iq4xs_b4096 A26-I-01 r1: ✓ ext=277 TTA=27.1s total=27.3s think=738 finish=stop 
+[2/76] iq4xs_b4096 A26-I-02 r1: ✓ ext=62 TTA=89.8s total=89.9s think=2466 finish=stop 
+[3/76] iq4xs_b4096 A26-I-03 r1: ✓ ext=79 TTA=149.6s total=149.8s think=4096 finish=stop 
+[4/76] iq4xs_b4096 A26-I-04 r1: ✓ ext=70 TTA=95.9s total=96.0s think=2633 finish=stop 
+[5/76] iq4xs_b4096 A26-I-05 r1: ✓ ext=65 TTA=104.7s total=104.9s think=2869 finish=stop 
+[6/76] iq4xs_b4096 A26-I-06 r1: ✓ ext=441 TTA=78.4s total=78.5s think=2154 finish=stop 
+[7/76] iq4xs_b4096 A26-I-07 r1: ✓ ext=396 TTA=65.8s total=66.0s think=1808 finish=stop 
+[8/76] iq4xs_b4096 A26-I-08 r1: ✓ ext=244 TTA=75.9s total=76.1s think=2067 finish=stop 
+[9/76] iq4xs_b4096 A26-I-09 r1: ✗ ext=4 TTA=149.7s total=149.8s think=4076 finish=stop 
+[10/76] iq4xs_b4096 A26-I-10 r1: ✗ ext=191 TTA=149.6s total=149.8s think=4096 finish=stop 
+[11/76] iq4xs_b4096 A26-I-11 r1: ✗ ext=92 TTA=149.7s total=149.8s think=4093 finish=stop 
+[12/76] iq4xs_b4096 A26-I-12 r1: ✓ ext=161 TTA=149.7s total=149.9s think=4094 finish=stop 
+[13/76] iq4xs_b4096 A26-I-13 r1: ✗ ext=462 TTA=149.7s total=149.9s think=4038 finish=stop 
+[14/76] iq4xs_b4096 A26-I-14 r1: ✗ ext=None TTA=149.6s total=302.0s think=4094 finish=length 
+[15/76] iq4xs_b4096 A26-I-15 r1: ✗ ext=104 TTA=149.9s total=150.1s think=4096 finish=stop 
+[16/76] iq4xs_b4096 A26-II-01 r1: ✓ ext=178 TTA=78.7s total=78.9s think=2162 finish=stop 
+[17/76] iq4xs_b4096 A26-II-02 r1: ✓ ext=243 TTA=150.1s total=150.3s think=4096 finish=stop 
+[18/76] iq4xs_b4096 A26-II-03 r1: ✗ ext=126 TTA=149.7s total=149.9s think=4068 finish=stop 
+[19/76] iq4xs_b4096 A26-II-04 r1: ✓ ext=279 TTA=108.6s total=108.8s think=2965 finish=stop 
+[20/76] iq4xs_b4096 A26-II-05 r1: ✓ ext=190 TTA=49.9s total=50.1s think=1368 finish=stop 
+[21/76] iq4xs_b4096 A26-II-06 r1: ✓ ext=50 TTA=149.5s total=149.7s think=4094 finish=stop 
+[22/76] iq4xs_b4096 A26-II-07 r1: ✓ ext=754 TTA=149.6s total=149.8s think=4080 finish=stop 
+[23/76] iq4xs_b4096 A26-II-08 r1: ✗ ext=124 TTA=149.6s total=149.7s think=4087 finish=stop 
+[24/76] iq4xs_b4096 A26-II-09 r1: ✗ ext=349 TTA=149.6s total=149.7s think=4064 finish=stop 
+[25/76] iq4xs_b4096 A26-II-10 r1: ✓ ext=850 TTA=149.7s total=149.9s think=4082 finish=stop 
+[26/76] iq4xs_b4096 A26-II-11 r1: ✓ ext=132 TTA=149.6s total=149.8s think=4096 finish=stop 
+[27/76] iq4xs_b4096 A26-II-12 r1: ✓ ext=223 TTA=149.7s total=149.9s think=4092 finish=stop 
+[28/76] iq4xs_b4096 A26-II-13 r1: ✗ ext=13 TTA=149.7s total=149.8s think=4084 finish=stop 
+[29/76] iq4xs_b4096 A26-II-14 r1: ✗ ext=137 TTA=149.7s total=149.9s think=4088 finish=stop 
+[30/76] iq4xs_b4096 A26-II-15 r1: ✗ ext=242 TTA=149.7s total=149.9s think=4032 finish=stop 
+[31/76] iq4xs_b4096 H1 r1: ✓ ext=18 TTA=57.3s total=57.4s think=1574 finish=stop 
+[32/76] iq4xs_b4096 H2 r1: ✓ ext={'possible': False, 'n': 8125} TTA=109.4s total=109.8s think=3005 finish=stop 
+[33/76] iq4xs_b4096 H3 r1: ✓ ext=288 TTA=57.7s total=57.9s think=1587 finish=stop 
+[34/76] iq4xs_b4096 H4 r1: ✓ ext={'length': 6, 'count': 12} TTA=149.5s total=149.9s think=4093 finish=stop 
+[35/76] iq4xs_b4096 H5 r1: ✓ ext={'person': '乙', 'drink': '茶'} TTA=125.6s total=125.9s think=3436 finish=stop 
+[36/76] iq4xs_b4096 H6 r1: ✓ ext={'distance': 16, 'count': 2} TTA=111.2s total=111.6s think=3049 finish=stop 
+[37/76] iq4xs_b4096 H7 r1: ✓ ext=533 TTA=12.7s total=12.9s think=343 finish=stop 
+[38/76] iq4xs_b4096 H8 r1: ✓ ext=def evaluate(s: str) -> int:
+  TTA=149.5s total=171.5s think=4096 finish=stop 
+[39/76] iq4xs_b4096 A26-I-01 r2: ✓ ext=277 TTA=26.7s total=26.9s think=726 finish=stop 
+[40/76] iq4xs_b4096 A26-I-02 r2: ✓ ext=62 TTA=72.2s total=72.4s think=1984 finish=stop 
+[41/76] iq4xs_b4096 A26-I-03 r2: ✓ ext=79 TTA=143.4s total=143.5s think=3925 finish=stop 
+[42/76] iq4xs_b4096 A26-I-04 r2: ✓ ext=70 TTA=147.8s total=147.9s think=4049 finish=stop 
+[43/76] iq4xs_b4096 A26-I-05 r2: ✓ ext=65 TTA=22.8s total=22.9s think=618 finish=stop 
+[44/76] iq4xs_b4096 A26-I-06 r2: ✓ ext=441 TTA=149.5s total=149.7s think=4092 finish=stop 
+[45/76] iq4xs_b4096 A26-I-07 r2: ✓ ext=396 TTA=137.5s total=137.7s think=3769 finish=stop 
+[46/76] iq4xs_b4096 A26-I-08 r2: ✓ ext=244 TTA=68.9s total=69.1s think=1877 finish=stop 
+[47/76] iq4xs_b4096 A26-I-09 r2: ✓ ext=29 TTA=149.7s total=149.9s think=4079 finish=stop 
+[48/76] iq4xs_b4096 A26-I-10 r2: ✗ ext=214 TTA=149.6s total=149.8s think=4096 finish=stop 
+[49/76] iq4xs_b4096 A26-I-11 r2: ✗ ext=722 TTA=149.7s total=149.9s think=4054 finish=stop 
+[50/76] iq4xs_b4096 A26-I-12 r2: ✓ ext=161 TTA=149.7s total=149.9s think=4088 finish=stop 
+[51/76] iq4xs_b4096 A26-I-13 r2: ✗ ext=443 TTA=149.7s total=149.9s think=4059 finish=stop 
+[52/76] iq4xs_b4096 A26-I-14 r2: ✗ ext=124 TTA=149.6s total=149.7s think=4093 finish=stop 
+[53/76] iq4xs_b4096 A26-I-15 r2: ✗ ext=144 TTA=149.9s total=150.1s think=4096 finish=stop 
+[54/76] iq4xs_b4096 A26-II-01 r2: ✓ ext=178 TTA=83.8s total=84.0s think=2303 finish=stop 
+[55/76] iq4xs_b4096 A26-II-02 r2: ✓ ext=243 TTA=150.1s total=150.3s think=4096 finish=stop 
+[56/76] iq4xs_b4096 A26-II-03 r2: ✓ ext=503 TTA=149.7s total=149.9s think=4076 finish=stop 
+[57/76] iq4xs_b4096 A26-II-04 r2: ✓ ext=279 TTA=148.9s total=149.1s think=4067 finish=stop 
+[58/76] iq4xs_b4096 A26-II-05 r2: ✓ ext=190 TTA=56.0s total=56.2s think=1539 finish=stop 
+[59/76] iq4xs_b4096 A26-II-06 r2: ✓ ext=50 TTA=149.4s total=149.6s think=4093 finish=stop 
+[60/76] iq4xs_b4096 A26-II-07 r2: ✓ ext=754 TTA=129.4s total=129.6s think=3535 finish=stop 
+[61/76] iq4xs_b4096 A26-II-08 r2: ✓ ext=245 TTA=149.5s total=149.6s think=4086 finish=stop 
+[62/76] iq4xs_b4096 A26-II-09 r2: ✗ ext=120 TTA=149.5s total=149.7s think=4018 finish=stop 
+[63/76] iq4xs_b4096 A26-II-10 r2: ✗ ext=255 TTA=149.6s total=149.8s think=4088 finish=stop 
+[64/76] iq4xs_b4096 A26-II-11 r2: ✗ ext=962 TTA=149.6s total=149.8s think=4091 finish=stop 
+[65/76] iq4xs_b4096 A26-II-12 r2: ✓ ext=223 TTA=149.6s total=149.8s think=4096 finish=stop 
+[66/76] iq4xs_b4096 A26-II-13 r2: ✗ ext=12 TTA=149.6s total=149.8s think=4091 finish=stop 
+[67/76] iq4xs_b4096 A26-II-14 r2: ✗ ext=118 TTA=149.7s total=149.9s think=4088 finish=stop 
+[68/76] iq4xs_b4096 A26-II-15 r2: ✗ ext=243 TTA=149.7s total=149.9s think=4039 finish=stop 
+[69/76] iq4xs_b4096 H1 r2: ✓ ext=18 TTA=59.7s total=59.9s think=1641 finish=stop 
+[70/76] iq4xs_b4096 H2 r2: ✓ ext={'possible': False, 'n': 8125} TTA=65.0s total=65.4s think=1787 finish=stop 
+[71/76] iq4xs_b4096 H3 r2: ✓ ext=288 TTA=46.6s total=46.8s think=1280 finish=stop 
+[72/76] iq4xs_b4096 H4 r2: ✓ ext={'length': 6, 'count': 12} TTA=149.5s total=149.9s think=4094 finish=stop 
+[73/76] iq4xs_b4096 H5 r2: ✓ ext={'person': '乙', 'drink': '茶'} TTA=130.8s total=131.2s think=3582 finish=stop 
+[74/76] iq4xs_b4096 H6 r2: ✓ ext={'distance': 16, 'count': 2} TTA=76.2s total=76.6s think=2092 finish=stop 
+[75/76] iq4xs_b4096 H7 r2: ✓ ext=533 TTA=15.2s total=15.3s think=411 finish=stop 
+[76/76] iq4xs_b4096 H8 r2: ✗ ext=def evaluate(s: str) -> int:
+  TTA=149.5s total=170.3s think=4094 finish=stop 
+資料來源：`/home/ubuntukururinpa/e4/e4_main_iq4xs/iq4xs_b4096/results.jsonl`（76 筆）。答對率附 Wilson 95% 信賴區間。
+
+| 條件 | 題數×次數 | 答對率 | 95% CI | 擷取失敗 | 截斷 | 平均思考 chunk | 平均 TTA (s) | 平均總耗時 (s) |
+|---|---:|---:|---|---:|---:|---:|---:|---:|
+| iq4xs_b4096 | 76 | 68.4% | [57.3%, 77.8%] | 1 | 1 | 3276 | 119.9 | 122.7 |
+
+各題答對次數（條件 × 題號）：
+
+| 題號 | iq4xs_b4096 |
+|---|---:|
+| A26-I-01 | 2/2 |
+| A26-I-02 | 2/2 |
+| A26-I-03 | 2/2 |
+| A26-I-04 | 2/2 |
+| A26-I-05 | 2/2 |
+| A26-I-06 | 2/2 |
+| A26-I-07 | 2/2 |
+| A26-I-08 | 2/2 |
+| A26-I-09 | 1/2 |
+| A26-I-10 | 0/2 |
+| A26-I-11 | 0/2 |
+| A26-I-12 | 2/2 |
+| A26-I-13 | 0/2 |
+| A26-I-14 | 0/2 |
+| A26-I-15 | 0/2 |
+| A26-II-01 | 2/2 |
+| A26-II-02 | 2/2 |
+| A26-II-03 | 1/2 |
+| A26-II-04 | 2/2 |
+| A26-II-05 | 2/2 |
+| A26-II-06 | 2/2 |
+| A26-II-07 | 2/2 |
+| A26-II-08 | 1/2 |
+| A26-II-09 | 0/2 |
+| A26-II-10 | 1/2 |
+| A26-II-11 | 1/2 |
+| A26-II-12 | 2/2 |
+| A26-II-13 | 0/2 |
+| A26-II-14 | 0/2 |
+| A26-II-15 | 0/2 |
+| H1 | 2/2 |
+| H2 | 2/2 |
+| H3 | 2/2 |
+| H4 | 2/2 |
+| H5 | 2/2 |
+| H6 | 2/2 |
+| H7 | 2/2 |
+| H8 | 1/2 |
+
+wrote /home/ubuntukururinpa/e4/e4_main_iq4xs/iq4xs_b4096/results_summary.md

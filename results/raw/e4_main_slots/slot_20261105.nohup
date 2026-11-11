@@ -1,0 +1,375 @@
+2026-11-05T09:28:58+08:00 開始 MTP 掃描 IQ4_XS
+2026-11-05T09:28:59+08:00 啟動 mtp_off：
+2026-11-05T09:29:03+08:00 mtp_off 就緒：nvidia-smi 13754 MiB
+mtp_off code r1: tg=27.79 tok=512 draft=None acc=None rate=None
+mtp_off code r2: tg=27.78 tok=512 draft=None acc=None rate=None
+mtp_off math r1: tg=27.77 tok=512 draft=None acc=None rate=None
+mtp_off math r2: tg=27.76 tok=512 draft=None acc=None rate=None
+mtp_off chat r1: tg=27.77 tok=417 draft=None acc=None rate=None
+mtp_off chat r2: tg=27.77 tok=426 draft=None acc=None rate=None
+mtp_off_greedy code r1: tg=27.76 tok=512 draft=None acc=None rate=None
+mtp_off_greedy math r1: tg=27.76 tok=512 draft=None acc=None rate=None
+mtp_off_greedy chat r1: tg=27.75 tok=473 draft=None acc=None rate=None
+mtp_off_think code r1: tg=27.70 tok=1363 draft=None acc=None rate=None
+mtp_off_think math r1: tg=27.76 tok=536 draft=None acc=None rate=None
+mtp_off_think chat r1: tg=27.75 tok=833 draft=None acc=None rate=None
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_iq4xs_20261105/server_mtp_off.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 12726.35, 'cpu_mapped_mib': 521.0, 'kv_mib': 544.0, 'rs_mib': 149.62, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 13580, 'fit_free_mib': 15544, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 13580.25}
+2026-11-05T09:33:25+08:00 啟動 mtp_n1：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 1
+2026-11-05T09:33:29+08:00 mtp_n1 就緒：nvidia-smi 15194 MiB
+mtp_n1 code r1: tg=46.65 tok=512 draft=261 acc=249 rate=0.954
+mtp_n1 code r2: tg=46.27 tok=512 draft=265 acc=246 rate=0.928
+mtp_n1 math r1: tg=47.51 tok=512 draft=258 acc=253 rate=0.981
+mtp_n1 math r2: tg=47.16 tok=512 draft=260 acc=251 rate=0.965
+mtp_n1 chat r1: tg=38.58 tok=417 draft=259 acc=157 rate=0.606
+mtp_n1 chat r2: tg=38.81 tok=426 draft=263 acc=162 rate=0.616
+mtp_n1_greedy code r1: tg=47.35 tok=512 draft=258 acc=252 rate=0.977
+mtp_n1_greedy math r1: tg=47.14 tok=512 draft=259 acc=251 rate=0.969
+mtp_n1_greedy chat r1: tg=38.80 tok=473 draft=292 acc=180 rate=0.616
+mtp_n1_think code r1: tg=44.10 tok=1363 draft=739 acc=624 rate=0.844
+mtp_n1_think math r1: tg=46.47 tok=536 draft=276 acc=260 rate=0.942
+mtp_n1_think chat r1: tg=38.59 tok=659 draft=409 acc=250 rate=0.611
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_iq4xs_20261105/server_mtp_n1.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 13061.1, 'cpu_mapped_mib': 521.0, 'kv_mib': 544.0, 'rs_mib': 299.25, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 15017, 'fit_free_mib': 15394, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 14064.63}
+2026-11-05T09:36:14+08:00 啟動 mtp_n2：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 2
+2026-11-05T09:36:18+08:00 mtp_n2 就緒：nvidia-smi 15344 MiB
+mtp_n2 code r1: tg=59.47 tok=512 draft=366 acc=327 rate=0.893
+mtp_n2 code r2: tg=56.88 tok=512 draft=386 acc=318 rate=0.824
+mtp_n2 math r1: tg=61.25 tok=512 draft=358 acc=332 rate=0.927
+mtp_n2 math r2: tg=60.93 tok=512 draft=360 acc=331 rate=0.919
+mtp_n2 chat r1: tg=39.03 tok=446 draft=490 acc=201 rate=0.41
+mtp_n2 chat r2: tg=38.58 tok=441 draft=490 acc=195 rate=0.398
+mtp_n2_greedy code r1: tg=59.93 tok=512 draft=366 acc=328 rate=0.896
+mtp_n2_greedy math r1: tg=61.95 tok=512 draft=353 acc=334 rate=0.946
+mtp_n2_greedy chat r1: tg=42.78 tok=473 draft=474 acc=236 rate=0.498
+mtp_n2_think code r1: tg=51.31 tok=2048 draft=1703 acc=1195 rate=0.702
+mtp_n2_think math r1: tg=57.17 tok=716 draft=536 acc=448 rate=0.836
+mtp_n2_think chat r1: tg=38.77 tok=639 draft=706 acc=286 rate=0.405
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_iq4xs_20261105/server_mtp_n2.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 13061.1, 'cpu_mapped_mib': 521.0, 'kv_mib': 544.0, 'rs_mib': 448.88, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 15166, 'fit_free_mib': 15244, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 14214.26}
+2026-11-05T09:38:58+08:00 啟動 mtp_n3：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 3
+2026-11-05T09:39:02+08:00 mtp_n3 就緒：nvidia-smi 15494 MiB
+mtp_n3 code r1: tg=68.59 tok=512 draft=434 acc=366 rate=0.843
+mtp_n3 code r2: tg=62.85 tok=512 draft=476 acc=352 rate=0.739
+mtp_n3 math r1: tg=70.41 tok=512 draft=423 acc=369 rate=0.872
+mtp_n3 math r2: tg=70.25 tok=512 draft=426 acc=369 rate=0.866
+mtp_n3 chat r1: tg=37.17 tok=446 draft=702 acc=211 rate=0.301
+mtp_n3 chat r2: tg=37.40 tok=441 draft=690 acc=210 rate=0.304
+mtp_n3_greedy code r1: tg=69.41 tok=512 draft=429 acc=367 rate=0.855
+mtp_n3_greedy math r1: tg=72.28 tok=512 draft=413 acc=373 rate=0.903
+mtp_n3_greedy chat r1: tg=39.09 tok=473 draft=708 acc=236 rate=0.333
+mtp_n3_think code r1: tg=52.83 tok=2048 draft=2256 acc=1294 rate=0.574
+mtp_n3_think math r1: tg=63.65 tok=716 draft=657 acc=497 rate=0.756
+mtp_n3_think chat r1: tg=37.73 tok=639 draft=990 acc=308 rate=0.311
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_iq4xs_20261105/server_mtp_n3.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 13061.1, 'cpu_mapped_mib': 521.0, 'kv_mib': 544.0, 'rs_mib': 598.5, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 15316, 'fit_free_mib': 15094, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 14363.88}
+2026-11-05T09:41:36+08:00 啟動 mtp_n4：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 4
+2026-11-05T09:41:40+08:00 mtp_n4 就緒：nvidia-smi 15644 MiB
+mtp_n4 code r1: tg=74.22 tok=512 draft=491 acc=388 rate=0.79
+mtp_n4 code r2: tg=70.23 tok=512 draft=521 acc=380 rate=0.729
+mtp_n4 math r1: tg=78.54 tok=512 draft=465 acc=394 rate=0.847
+mtp_n4 math r2: tg=76.46 tok=512 draft=479 acc=391 rate=0.816
+mtp_n4 chat r1: tg=33.31 tok=464 draft=1000 acc=214 rate=0.214
+mtp_n4 chat r2: tg=34.73 tok=362 draft=748 acc=174 rate=0.233
+mtp_n4_greedy code r1: tg=72.87 tok=512 draft=501 acc=385 rate=0.768
+mtp_n4_greedy math r1: tg=79.75 tok=512 draft=458 acc=396 rate=0.865
+mtp_n4_greedy chat r1: tg=36.40 tok=473 draft=932 acc=239 rate=0.256
+mtp_n4_think code r1: tg=58.02 tok=1538 draft=1896 acc=1063 rate=0.561
+mtp_n4_think math r1: tg=74.85 tok=711 draft=680 acc=540 rate=0.794
+mtp_n4_think chat r1: tg=35.68 tok=466 draft=936 acc=231 rate=0.247
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_iq4xs_20261105/server_mtp_n4.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 13061.1, 'cpu_mapped_mib': 521.0, 'kv_mib': 544.0, 'rs_mib': 748.12, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 15466, 'fit_free_mib': 14944, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 14513.5}
+2026-11-05T09:43:53+08:00 啟動 mtp_n6：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 6
+2026-11-05T09:43:57+08:00 mtp_n6 啟動失敗：0.02.400.361 E ggml_backend_cuda_buffer_type_alloc_buffer: allocating 114.02 MiB on device 0: cudaMalloc failed: out of memory
+2026-11-05T09:43:57+08:00 ALL_DONE
+2026-11-05T09:43:58+08:00 END
+2026-11-05T09:43:58+08:00 開始 MTP 掃描 Q2_K_XL
+2026-11-05T09:43:58+08:00 啟動 mtp_off：
+2026-11-05T09:44:00+08:00 mtp_off 就緒：nvidia-smi 9658 MiB
+mtp_off code r1: tg=35.23 tok=512 draft=None acc=None rate=None
+mtp_off code r2: tg=35.17 tok=512 draft=None acc=None rate=None
+mtp_off math r1: tg=35.14 tok=512 draft=None acc=None rate=None
+mtp_off math r2: tg=35.11 tok=512 draft=None acc=None rate=None
+mtp_off chat r1: tg=35.11 tok=512 draft=None acc=None rate=None
+mtp_off chat r2: tg=35.13 tok=362 draft=None acc=None rate=None
+mtp_off_greedy code r1: tg=35.11 tok=512 draft=None acc=None rate=None
+mtp_off_greedy math r1: tg=35.11 tok=512 draft=None acc=None rate=None
+mtp_off_greedy chat r1: tg=35.14 tok=401 draft=None acc=None rate=None
+mtp_off_think code r1: tg=35.07 tok=929 draft=None acc=None rate=None
+mtp_off_think math r1: tg=35.10 tok=627 draft=None acc=None rate=None
+mtp_off_think chat r1: tg=35.09 tok=566 draft=None acc=None rate=None
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_q2kxl_20261105/server_mtp_off.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 8630.57, 'cpu_mapped_mib': 397.85, 'kv_mib': 544.0, 'rs_mib': 149.62, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 9484, 'fit_free_mib': 15544, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 9484.47}
+2026-11-05T09:47:10+08:00 啟動 mtp_n1：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 1
+2026-11-05T09:47:14+08:00 mtp_n1 就緒：nvidia-smi 11098 MiB
+mtp_n1 code r1: tg=54.91 tok=512 draft=264 acc=246 rate=0.932
+mtp_n1 code r2: tg=54.01 tok=512 draft=269 acc=241 rate=0.896
+mtp_n1 math r1: tg=55.34 tok=512 draft=262 acc=248 rate=0.947
+mtp_n1 math r2: tg=55.35 tok=512 draft=263 acc=248 rate=0.943
+mtp_n1 chat r1: tg=45.11 tok=512 draft=322 acc=188 rate=0.584
+mtp_n1 chat r2: tg=44.94 tok=373 draft=236 acc=136 rate=0.576
+mtp_n1_greedy code r1: tg=55.37 tok=512 draft=262 acc=248 rate=0.947
+mtp_n1_greedy math r1: tg=55.78 tok=512 draft=260 acc=250 rate=0.962
+mtp_n1_greedy chat r1: tg=45.70 tok=389 draft=242 acc=146 rate=0.603
+mtp_n1_think code r1: tg=51.05 tok=929 draft=517 acc=412 rate=0.797
+mtp_n1_think math r1: tg=55.52 tok=627 draft=321 acc=306 rate=0.953
+mtp_n1_think chat r1: tg=43.80 tok=556 draft=361 acc=195 rate=0.54
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_q2kxl_20261105/server_mtp_n1.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 8965.31, 'cpu_mapped_mib': 397.85, 'kv_mib': 544.0, 'rs_mib': 299.25, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 10921, 'fit_free_mib': 15394, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 9968.84}
+2026-11-05T09:49:27+08:00 啟動 mtp_n2：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 2
+2026-11-05T09:49:31+08:00 mtp_n2 就緒：nvidia-smi 11248 MiB
+mtp_n2 code r1: tg=63.53 tok=512 draft=378 acc=322 rate=0.852
+mtp_n2 code r2: tg=62.77 tok=512 draft=383 acc=319 rate=0.833
+mtp_n2 math r1: tg=66.85 tok=512 draft=360 acc=331 rate=0.919
+mtp_n2 math r2: tg=64.06 tok=512 draft=374 acc=323 rate=0.864
+mtp_n2 chat r1: tg=43.82 tok=502 draft=538 acc=233 rate=0.433
+mtp_n2 chat r2: tg=41.92 tok=507 draft=568 acc=223 rate=0.393
+mtp_n2_greedy code r1: tg=66.13 tok=512 draft=362 acc=329 rate=0.909
+mtp_n2_greedy math r1: tg=67.13 tok=512 draft=357 acc=332 rate=0.93
+mtp_n2_greedy chat r1: tg=48.14 tok=402 draft=392 acc=206 rate=0.526
+mtp_n2_think code r1: tg=58.16 tok=843 draft=680 acc=502 rate=0.738
+mtp_n2_think math r1: tg=65.58 tok=702 draft=502 acc=451 rate=0.898
+mtp_n2_think chat r1: tg=42.50 tok=2048 draft=2252 acc=920 rate=0.409
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_q2kxl_20261105/server_mtp_n2.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 8965.31, 'cpu_mapped_mib': 397.85, 'kv_mib': 544.0, 'rs_mib': 448.88, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 11071, 'fit_free_mib': 15244, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 10118.47}
+2026-11-05T09:52:09+08:00 啟動 mtp_n3：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 3
+2026-11-05T09:52:14+08:00 mtp_n3 就緒：nvidia-smi 11398 MiB
+mtp_n3 code r1: tg=68.29 tok=512 draft=444 acc=362 rate=0.815
+mtp_n3 code r2: tg=65.25 tok=512 draft=468 acc=355 rate=0.759
+mtp_n3 math r1: tg=70.20 tok=512 draft=434 acc=366 rate=0.843
+mtp_n3 math r2: tg=69.12 tok=512 draft=441 acc=363 rate=0.823
+mtp_n3 chat r1: tg=39.67 tok=502 draft=753 acc=250 rate=0.332
+mtp_n3 chat r2: tg=37.70 tok=507 draft=804 acc=238 rate=0.296
+mtp_n3_greedy code r1: tg=70.65 tok=512 draft=430 acc=367 rate=0.853
+mtp_n3_greedy math r1: tg=71.18 tok=512 draft=428 acc=368 rate=0.86
+mtp_n3_greedy chat r1: tg=43.94 tok=402 draft=546 acc=219 rate=0.401
+mtp_n3_think code r1: tg=58.48 tok=843 draft=861 acc=555 rate=0.645
+mtp_n3_think math r1: tg=68.58 tok=702 draft=609 acc=498 rate=0.818
+mtp_n3_think chat r1: tg=40.65 tok=2048 draft=3000 acc=1046 rate=0.349
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_q2kxl_20261105/server_mtp_n3.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 8965.31, 'cpu_mapped_mib': 397.85, 'kv_mib': 544.0, 'rs_mib': 598.5, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 11220, 'fit_free_mib': 15094, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 10268.09}
+2026-11-05T09:54:55+08:00 啟動 mtp_n4：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 4
+2026-11-05T09:54:59+08:00 mtp_n4 就緒：nvidia-smi 11548 MiB
+mtp_n4 code r1: tg=70.58 tok=512 draft=523 acc=380 rate=0.727
+mtp_n4 code r2: tg=67.21 tok=512 draft=551 acc=373 rate=0.677
+mtp_n4 math r1: tg=75.29 tok=512 draft=491 acc=388 rate=0.79
+mtp_n4 math r2: tg=73.49 tok=512 draft=502 acc=385 rate=0.767
+mtp_n4 chat r1: tg=34.25 tok=449 draft=948 acc=211 rate=0.223
+mtp_n4 chat r2: tg=34.01 tok=435 draft=924 acc=203 rate=0.22
+mtp_n4_greedy code r1: tg=73.44 tok=512 draft=501 acc=385 rate=0.768
+mtp_n4_greedy math r1: tg=78.36 tok=512 draft=470 acc=393 rate=0.836
+mtp_n4_greedy chat r1: tg=36.89 tok=380 draft=744 acc=193 rate=0.259
+mtp_n4_think code r1: tg=54.24 tok=1155 draft=1536 acc=771 rate=0.502
+mtp_n4_think math r1: tg=73.57 tok=706 draft=692 acc=532 rate=0.769
+mtp_n4_think chat r1: tg=33.79 tok=590 draft=1260 acc=274 rate=0.217
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_q2kxl_20261105/server_mtp_n4.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 8965.31, 'cpu_mapped_mib': 397.85, 'kv_mib': 544.0, 'rs_mib': 748.12, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 11370, 'fit_free_mib': 14944, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 10417.71}
+2026-11-05T09:57:12+08:00 啟動 mtp_n6：--spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 6
+2026-11-05T09:57:16+08:00 mtp_n6 就緒：nvidia-smi 11846 MiB
+mtp_n6 code r1: tg=64.11 tok=512 draft=678 acc=398 rate=0.587
+mtp_n6 code r2: tg=63.39 tok=512 draft=685 acc=396 rate=0.578
+mtp_n6 math r1: tg=73.73 tok=512 draft=588 acc=412 rate=0.701
+mtp_n6 math r2: tg=67.54 tok=512 draft=642 acc=403 rate=0.628
+mtp_n6 chat r1: tg=28.54 tok=512 draft=1518 acc=255 rate=0.168
+mtp_n6 chat r2: tg=26.43 tok=447 draft=1440 acc=206 rate=0.143
+mtp_n6_greedy code r1: tg=70.42 tok=512 draft=617 acc=408 rate=0.661
+mtp_n6_greedy math r1: tg=71.84 tok=512 draft=604 acc=410 rate=0.679
+mtp_n6_greedy chat r1: tg=30.02 tok=457 draft=1296 acc=240 rate=0.185
+mtp_n6_think code r1: tg=52.22 tok=763 draft=1242 acc=555 rate=0.447
+mtp_n6_think math r1: tg=71.57 tok=698 draft=828 acc=560 rate=0.676
+mtp_n6_think chat r1: tg=27.47 tok=550 draft=1704 acc=265 rate=0.156
+{'log': '/home/ubuntukururinpa/mtp/mtp_main_q2kxl_20261105/server_mtp_n6.log', 'n_ctx': 16384, 'offloaded': '66/66', 'cuda_model_mib': 8965.31, 'cpu_mapped_mib': 397.85, 'kv_mib': 544.0, 'rs_mib': 1047.38, 'cuda_compute_mib': 160.28, 'host_compute_mib': 36.28, 'fit_projected_mib': 11669, 'fit_free_mib': 14646, 'loaded': True, 'kv_formula_mib': 544.0, 'kv_err_mib': 0.0, 'cuda_sum_mib': 10716.97}
+2026-11-05T09:59:41+08:00 ALL_DONE
+2026-11-05T09:59:41+08:00 END
+2026-11-05T09:59:41+08:00 開始 E4 IQ4_XS
+2026-11-05T09:59:41+08:00 今天的截止時間：12:50
+2026-11-05T09:59:41+08:00 開始 iq4xs_b1024
+2026-11-05T09:59:41+08:00 啟動伺服器：-m /models/Qwen3.8-27B-UD-IQ4_XS.gguf -ngl 99 -c 32768 -fa on -np 1 -ctk q8_0 -ctv q8_0 --cache-ram 0 --jinja --no-reasoning-preserve --reasoning-budget 1024 -lv 4 --port 8080 -fit off
+2026-11-05T09:59:44+08:00 伺服器就緒：14378 MiB
+[1/76] iq4xs_b1024 A26-I-01 r1: ✓ ext=277 TTA=27.1s total=27.3s think=738 finish=stop 
+[2/76] iq4xs_b1024 A26-I-02 r1: ✓ ext=62 TTA=37.3s total=37.5s think=1024 finish=stop 
+[3/76] iq4xs_b1024 A26-I-03 r1: ✓ ext=79 TTA=37.4s total=37.5s think=1024 finish=stop 
+[4/76] iq4xs_b1024 A26-I-04 r1: ✗ ext=69 TTA=37.3s total=37.4s think=1022 finish=stop 
+[5/76] iq4xs_b1024 A26-I-05 r1: ✓ ext=65 TTA=37.4s total=37.6s think=1023 finish=stop 
+[6/76] iq4xs_b1024 A26-I-06 r1: ✓ ext=441 TTA=37.3s total=37.5s think=1024 finish=stop 
+[7/76] iq4xs_b1024 A26-I-07 r1: ✓ ext=396 TTA=37.3s total=37.5s think=1024 finish=stop 
+[8/76] iq4xs_b1024 A26-I-08 r1: ✓ ext=244 TTA=37.3s total=37.5s think=1008 finish=stop 
+[9/76] iq4xs_b1024 A26-I-09 r1: ✗ ext=101 TTA=37.5s total=37.6s think=1019 finish=stop 
+[10/76] iq4xs_b1024 A26-I-10 r1: ✗ ext=296 TTA=37.4s total=37.6s think=1024 finish=stop 
+[11/76] iq4xs_b1024 A26-I-11 r1: ✗ ext=448 TTA=37.4s total=37.6s think=1024 finish=stop 
+[12/76] iq4xs_b1024 A26-I-12 r1: ✗ ext=10 TTA=37.4s total=37.6s think=1024 finish=stop 
+[13/76] iq4xs_b1024 A26-I-13 r1: ✗ ext=251 TTA=37.5s total=37.6s think=1019 finish=stop 
+[14/76] iq4xs_b1024 A26-I-14 r1: ✗ ext=112 TTA=37.3s total=37.5s think=1024 finish=stop 
+[15/76] iq4xs_b1024 A26-I-15 r1: ✗ ext=1 TTA=37.6s total=37.7s think=1024 finish=stop 
+[16/76] iq4xs_b1024 A26-II-01 r1: ✓ ext=178 TTA=37.3s total=37.5s think=1024 finish=stop 
+[17/76] iq4xs_b1024 A26-II-02 r1: ✗ ext=1 TTA=37.7s total=37.8s think=1024 finish=stop 
+[18/76] iq4xs_b1024 A26-II-03 r1: ✗ ext=126 TTA=37.4s total=66.5s think=1020 finish=stop 
+[19/76] iq4xs_b1024 A26-II-04 r1: ✓ ext=279 TTA=37.4s total=37.6s think=1020 finish=stop 
+[20/76] iq4xs_b1024 A26-II-05 r1: ✓ ext=190 TTA=37.4s total=37.5s think=1021 finish=stop 
+[21/76] iq4xs_b1024 A26-II-06 r1: ✗ ext=12 TTA=37.3s total=37.5s think=1023 finish=stop 
+[22/76] iq4xs_b1024 A26-II-07 r1: ✗ ext=103 TTA=37.4s total=37.6s think=1016 finish=stop 
+[23/76] iq4xs_b1024 A26-II-08 r1: ✗ ext=125 TTA=37.3s total=37.5s think=1022 finish=stop 
+[24/76] iq4xs_b1024 A26-II-09 r1: ✗ ext=110 TTA=37.3s total=37.5s think=1021 finish=stop 
+[25/76] iq4xs_b1024 A26-II-10 r1: ✗ ext=996 TTA=37.4s total=37.6s think=1024 finish=stop 
+[26/76] iq4xs_b1024 A26-II-11 r1: ✗ ext=11 TTA=37.4s total=37.5s think=1024 finish=stop 
+[27/76] iq4xs_b1024 A26-II-12 r1: ✗ ext=100 TTA=37.4s total=37.6s think=1023 finish=stop 
+[28/76] iq4xs_b1024 A26-II-13 r1: ✗ ext=10 TTA=37.4s total=37.6s think=1022 finish=stop 
+[29/76] iq4xs_b1024 A26-II-14 r1: ✗ ext=12 TTA=37.5s total=37.6s think=1019 finish=stop 
+[30/76] iq4xs_b1024 A26-II-15 r1: ✗ ext=243 TTA=37.5s total=37.6s think=1007 finish=stop 
+[31/76] iq4xs_b1024 H1 r1: ✓ ext=18 TTA=37.3s total=37.4s think=1023 finish=stop 
+[32/76] iq4xs_b1024 H2 r1: ✗ ext={'possible': False, 'n': 8120} TTA=37.3s total=37.7s think=1024 finish=stop 
+[33/76] iq4xs_b1024 H3 r1: ✓ ext=288 TTA=37.3s total=37.5s think=1024 finish=stop 
+[34/76] iq4xs_b1024 H4 r1: ✗ ext={'length': 5, 'count': 4} TTA=37.3s total=37.7s think=1024 finish=stop 
+[35/76] iq4xs_b1024 H5 r1: ✗ ext={'person': None, 'drink': None TTA=37.5s total=37.7s think=1024 finish=stop 
+[36/76] iq4xs_b1024 H6 r1: ✓ ext={'distance': 16, 'count': 2} TTA=37.4s total=37.8s think=1024 finish=stop 
+[37/76] iq4xs_b1024 H7 r1: ✓ ext=533 TTA=12.7s total=12.9s think=343 finish=stop 
+[38/76] iq4xs_b1024 H8 r1: ✓ ext=def evaluate(s: str) -> int:
+  TTA=37.3s total=63.5s think=1024 finish=stop 
+[39/76] iq4xs_b1024 A26-I-01 r2: ✓ ext=277 TTA=26.6s total=26.8s think=726 finish=stop 
+[40/76] iq4xs_b1024 A26-I-02 r2: ✓ ext=62 TTA=37.3s total=37.5s think=1024 finish=stop 
+[41/76] iq4xs_b1024 A26-I-03 r2: ✓ ext=79 TTA=37.4s total=37.6s think=1024 finish=stop 
+[42/76] iq4xs_b1024 A26-I-04 r2: ✗ ext=68 TTA=37.3s total=37.4s think=1024 finish=stop 
+[43/76] iq4xs_b1024 A26-I-05 r2: ✓ ext=65 TTA=22.7s total=22.9s think=618 finish=stop 
+[44/76] iq4xs_b1024 A26-I-06 r2: ✓ ext=441 TTA=37.3s total=37.5s think=1023 finish=stop 
+[45/76] iq4xs_b1024 A26-I-07 r2: ✓ ext=396 TTA=37.3s total=49.5s think=1024 finish=stop 
+[46/76] iq4xs_b1024 A26-I-08 r2: ✗ ext=216 TTA=37.3s total=37.5s think=1011 finish=stop 
+[47/76] iq4xs_b1024 A26-I-09 r2: ✗ ext=35 TTA=37.5s total=37.6s think=1018 finish=stop 
+[48/76] iq4xs_b1024 A26-I-10 r2: ✗ ext=399 TTA=37.4s total=37.6s think=1024 finish=stop 
+[49/76] iq4xs_b1024 A26-I-11 r2: ✗ ext=168 TTA=37.4s total=37.6s think=1015 finish=stop 
+[50/76] iq4xs_b1024 A26-I-12 r2: ✗ ext=31 TTA=37.5s total=37.6s think=1023 finish=stop 
+[51/76] iq4xs_b1024 A26-I-13 r2: ✗ ext=116 TTA=37.5s total=86.7s think=1010 finish=stop 
+[52/76] iq4xs_b1024 A26-I-14 r2: ✗ ext=328 TTA=37.4s total=37.5s think=1024 finish=stop 
+[53/76] iq4xs_b1024 A26-I-15 r2: ✗ ext=None TTA=37.6s total=187.6s think=1024 finish=length 
+[54/76] iq4xs_b1024 A26-II-01 r2: ✓ ext=178 TTA=37.3s total=37.5s think=1024 finish=stop 
+[55/76] iq4xs_b1024 A26-II-02 r2: ✗ ext=3 TTA=37.7s total=37.8s think=1024 finish=stop 
+[56/76] iq4xs_b1024 A26-II-03 r2: ✗ ext=252 TTA=37.4s total=67.8s think=1023 finish=stop 
+[57/76] iq4xs_b1024 A26-II-04 r2: ✗ ext=309 TTA=37.4s total=37.6s think=1022 finish=stop 
+[58/76] iq4xs_b1024 A26-II-05 r2: ✓ ext=190 TTA=37.3s total=37.5s think=1024 finish=stop 
+[59/76] iq4xs_b1024 A26-II-06 r2: ✓ ext=50 TTA=37.3s total=85.7s think=1023 finish=stop 
+[60/76] iq4xs_b1024 A26-II-07 r2: ✗ ext=281 TTA=37.4s total=54.7s think=1018 finish=stop 
+[61/76] iq4xs_b1024 A26-II-08 r2: ✗ ext=50 TTA=37.3s total=37.5s think=1024 finish=stop 
+[62/76] iq4xs_b1024 A26-II-09 r2: ✗ ext=239 TTA=37.4s total=37.5s think=989 finish=stop 
+[63/76] iq4xs_b1024 A26-II-10 r2: ✗ ext=510 TTA=37.4s total=57.5s think=1024 finish=stop 
+[64/76] iq4xs_b1024 A26-II-11 r2: ✗ ext=4 TTA=37.4s total=37.5s think=1024 finish=stop 
+[65/76] iq4xs_b1024 A26-II-12 r2: ✗ ext=274847 TTA=37.4s total=63.8s think=1024 finish=stop 
+[66/76] iq4xs_b1024 A26-II-13 r2: ✗ ext=7 TTA=37.4s total=37.5s think=1024 finish=stop 
+[67/76] iq4xs_b1024 A26-II-14 r2: ✗ ext=30 TTA=37.5s total=37.6s think=1016 finish=stop 
+[68/76] iq4xs_b1024 A26-II-15 r2: ✗ ext=138 TTA=37.5s total=37.6s think=1016 finish=stop 
+[69/76] iq4xs_b1024 H1 r2: ✓ ext=18 TTA=37.3s total=37.4s think=1024 finish=stop 
+[70/76] iq4xs_b1024 H2 r2: ✓ ext={'possible': False, 'n': 8125} TTA=37.3s total=37.7s think=1024 finish=stop 
+[71/76] iq4xs_b1024 H3 r2: ✓ ext=288 TTA=37.3s total=37.5s think=1024 finish=stop 
+[72/76] iq4xs_b1024 H4 r2: ✗ ext={'length': 5, 'count': 6} TTA=37.3s total=38.0s think=1024 finish=stop 
+[73/76] iq4xs_b1024 H5 r2: ✗ ext={'person': None, 'drink': '咖啡' TTA=37.5s total=37.8s think=1024 finish=stop 
+[74/76] iq4xs_b1024 H6 r2: ✓ ext={'distance': 16, 'count': 2} TTA=37.4s total=37.8s think=1024 finish=stop 
+[75/76] iq4xs_b1024 H7 r2: ✓ ext=533 TTA=15.2s total=15.3s think=411 finish=stop 
+[76/76] iq4xs_b1024 H8 r2: ✗ ext=def evaluate(s):
+    def div(a TTA=37.3s total=57.5s think=1022 finish=stop 
+資料來源：`/home/ubuntukururinpa/e4/e4_main_iq4xs/iq4xs_b1024/results.jsonl`（76 筆）。答對率附 Wilson 95% 信賴區間。
+
+| 條件 | 題數×次數 | 答對率 | 95% CI | 擷取失敗 | 截斷 | 平均思考 chunk | 平均 TTA (s) | 平均總耗時 (s) |
+|---|---:|---:|---|---:|---:|---:|---:|---:|
+| iq4xs_b1024 | 76 | 38.2% | [28.1%, 49.4%] | 1 | 1 | 991 | 36.3 | 42.1 |
+
+各題答對次數（條件 × 題號）：
+
+| 題號 | iq4xs_b1024 |
+|---|---:|
+| A26-I-01 | 2/2 |
+| A26-I-02 | 2/2 |
+| A26-I-03 | 2/2 |
+| A26-I-04 | 0/2 |
+| A26-I-05 | 2/2 |
+| A26-I-06 | 2/2 |
+| A26-I-07 | 2/2 |
+| A26-I-08 | 1/2 |
+| A26-I-09 | 0/2 |
+| A26-I-10 | 0/2 |
+| A26-I-11 | 0/2 |
+| A26-I-12 | 0/2 |
+| A26-I-13 | 0/2 |
+| A26-I-14 | 0/2 |
+| A26-I-15 | 0/2 |
+| A26-II-01 | 2/2 |
+| A26-II-02 | 0/2 |
+| A26-II-03 | 0/2 |
+| A26-II-04 | 1/2 |
+| A26-II-05 | 2/2 |
+| A26-II-06 | 1/2 |
+| A26-II-07 | 0/2 |
+| A26-II-08 | 0/2 |
+| A26-II-09 | 0/2 |
+| A26-II-10 | 0/2 |
+| A26-II-11 | 0/2 |
+| A26-II-12 | 0/2 |
+| A26-II-13 | 0/2 |
+| A26-II-14 | 0/2 |
+| A26-II-15 | 0/2 |
+| H1 | 2/2 |
+| H2 | 1/2 |
+| H3 | 2/2 |
+| H4 | 0/2 |
+| H5 | 0/2 |
+| H6 | 2/2 |
+| H7 | 2/2 |
+| H8 | 1/2 |
+
+wrote /home/ubuntukururinpa/e4/e4_main_iq4xs/iq4xs_b1024/results_summary.md
+2026-11-05T10:53:05+08:00 ALL_DONE
+2026-11-05T10:53:05+08:00 END
+2026-11-05T10:53:05+08:00 完成 iq4xs_b1024
+2026-11-05T10:53:05+08:00 開始 iq4xs_b4096
+2026-11-05T10:53:06+08:00 啟動伺服器：-m /models/Qwen3.8-27B-UD-IQ4_XS.gguf -ngl 99 -c 32768 -fa on -np 1 -ctk q8_0 -ctv q8_0 --cache-ram 0 --jinja --no-reasoning-preserve --reasoning-budget 4096 -lv 4 --port 8080 -fit off
+2026-11-05T10:53:08+08:00 伺服器就緒：14378 MiB
+[1/76] iq4xs_b4096 A26-I-01 r1: ✓ ext=277 TTA=27.1s total=27.3s think=738 finish=stop 
+[2/76] iq4xs_b4096 A26-I-02 r1: ✓ ext=62 TTA=89.8s total=89.9s think=2466 finish=stop 
+[3/76] iq4xs_b4096 A26-I-03 r1: ✓ ext=79 TTA=149.6s total=149.8s think=4096 finish=stop 
+[4/76] iq4xs_b4096 A26-I-04 r1: ✓ ext=70 TTA=95.9s total=96.0s think=2633 finish=stop 
+[5/76] iq4xs_b4096 A26-I-05 r1: ✓ ext=65 TTA=104.7s total=104.9s think=2869 finish=stop 
+[6/76] iq4xs_b4096 A26-I-06 r1: ✓ ext=441 TTA=78.4s total=78.5s think=2154 finish=stop 
+[7/76] iq4xs_b4096 A26-I-07 r1: ✓ ext=396 TTA=65.8s total=66.0s think=1808 finish=stop 
+[8/76] iq4xs_b4096 A26-I-08 r1: ✓ ext=244 TTA=75.9s total=76.1s think=2067 finish=stop 
+[9/76] iq4xs_b4096 A26-I-09 r1: ✗ ext=4 TTA=149.7s total=149.8s think=4076 finish=stop 
+[10/76] iq4xs_b4096 A26-I-10 r1: ✗ ext=191 TTA=149.6s total=149.8s think=4096 finish=stop 
+[11/76] iq4xs_b4096 A26-I-11 r1: ✗ ext=92 TTA=149.7s total=149.8s think=4093 finish=stop 
+[12/76] iq4xs_b4096 A26-I-12 r1: ✓ ext=161 TTA=149.7s total=149.9s think=4094 finish=stop 
+[13/76] iq4xs_b4096 A26-I-13 r1: ✗ ext=462 TTA=149.7s total=149.9s think=4038 finish=stop 
+[14/76] iq4xs_b4096 A26-I-14 r1: ✗ ext=None TTA=149.6s total=302.0s think=4094 finish=length 
+[15/76] iq4xs_b4096 A26-I-15 r1: ✗ ext=104 TTA=149.9s total=150.1s think=4096 finish=stop 
+[16/76] iq4xs_b4096 A26-II-01 r1: ✓ ext=178 TTA=78.7s total=78.9s think=2162 finish=stop 
+[17/76] iq4xs_b4096 A26-II-02 r1: ✓ ext=243 TTA=150.1s total=150.3s think=4096 finish=stop 
+[18/76] iq4xs_b4096 A26-II-03 r1: ✗ ext=126 TTA=149.7s total=149.9s think=4068 finish=stop 
+[19/76] iq4xs_b4096 A26-II-04 r1: ✓ ext=279 TTA=108.6s total=108.8s think=2965 finish=stop 
+[20/76] iq4xs_b4096 A26-II-05 r1: ✓ ext=190 TTA=49.9s total=50.1s think=1368 finish=stop 
+[21/76] iq4xs_b4096 A26-II-06 r1: ✓ ext=50 TTA=149.5s total=149.7s think=4094 finish=stop 
+[22/76] iq4xs_b4096 A26-II-07 r1: ✓ ext=754 TTA=149.6s total=149.8s think=4080 finish=stop 
+[23/76] iq4xs_b4096 A26-II-08 r1: ✗ ext=124 TTA=149.6s total=149.7s think=4087 finish=stop 
+[24/76] iq4xs_b4096 A26-II-09 r1: ✗ ext=349 TTA=149.6s total=149.7s think=4064 finish=stop 
+[25/76] iq4xs_b4096 A26-II-10 r1: ✓ ext=850 TTA=149.7s total=149.9s think=4082 finish=stop 
+[26/76] iq4xs_b4096 A26-II-11 r1: ✓ ext=132 TTA=149.6s total=149.8s think=4096 finish=stop 
+[27/76] iq4xs_b4096 A26-II-12 r1: ✓ ext=223 TTA=149.7s total=149.9s think=4092 finish=stop 
+[28/76] iq4xs_b4096 A26-II-13 r1: ✗ ext=13 TTA=149.7s total=149.8s think=4084 finish=stop 
+[29/76] iq4xs_b4096 A26-II-14 r1: ✗ ext=137 TTA=149.7s total=149.9s think=4088 finish=stop 
+[30/76] iq4xs_b4096 A26-II-15 r1: ✗ ext=242 TTA=149.7s total=149.9s think=4032 finish=stop 
+[31/76] iq4xs_b4096 H1 r1: ✓ ext=18 TTA=57.3s total=57.4s think=1574 finish=stop 
+[32/76] iq4xs_b4096 H2 r1: ✓ ext={'possible': False, 'n': 8125} TTA=109.4s total=109.8s think=3005 finish=stop 
+[33/76] iq4xs_b4096 H3 r1: ✓ ext=288 TTA=57.7s total=57.9s think=1587 finish=stop 
+[34/76] iq4xs_b4096 H4 r1: ✓ ext={'length': 6, 'count': 12} TTA=149.5s total=149.9s think=4093 finish=stop 
+[35/76] iq4xs_b4096 H5 r1: ✓ ext={'person': '乙', 'drink': '茶'} TTA=125.6s total=125.9s think=3436 finish=stop 
+[36/76] iq4xs_b4096 H6 r1: ✓ ext={'distance': 16, 'count': 2} TTA=111.2s total=111.6s think=3049 finish=stop 
+[37/76] iq4xs_b4096 H7 r1: ✓ ext=533 TTA=12.7s total=12.9s think=343 finish=stop 
+[38/76] iq4xs_b4096 H8 r1: ✓ ext=def evaluate(s: str) -> int:
+  TTA=149.5s total=171.5s think=4096 finish=stop 
+[39/76] iq4xs_b4096 A26-I-01 r2: ✓ ext=277 TTA=26.7s total=26.9s think=726 finish=stop 
+[40/76] iq4xs_b4096 A26-I-02 r2: ✓ ext=62 TTA=72.2s total=72.4s think=1984 finish=stop 
+[41/76] iq4xs_b4096 A26-I-03 r2: ✓ ext=79 TTA=143.4s total=143.5s think=3925 finish=stop 
+[42/76] iq4xs_b4096 A26-I-04 r2: ✓ ext=70 TTA=147.8s total=147.9s think=4049 finish=stop 
+[43/76] iq4xs_b4096 A26-I-05 r2: ✓ ext=65 TTA=22.8s total=22.9s think=618 finish=stop 
+[44/76] iq4xs_b4096 A26-I-06 r2: ✓ ext=441 TTA=149.5s total=149.7s think=4092 finish=stop 
+[45/76] iq4xs_b4096 A26-I-07 r2: ✓ ext=396 TTA=137.5s total=137.7s think=3769 finish=stop 
+[46/76] iq4xs_b4096 A26-I-08 r2: ✓ ext=244 TTA=68.9s total=69.1s think=1877 finish=stop 
+[47/76] iq4xs_b4096 A26-I-09 r2: ✓ ext=29 TTA=149.7s total=149.9s think=4079 finish=stop 
+[48/76] iq4xs_b4096 A26-I-10 r2: ✗ ext=214 TTA=149.6s total=149.8s think=4096 finish=stop 
+[49/76] iq4xs_b4096 A26-I-11 r2: ✗ ext=722 TTA=149.7s total=149.9s think=4054 finish=stop 
+[50/76] iq4xs_b4096 A26-I-12 r2: ✓ ext=161 TTA=149.7s total=149.9s think=4088 finish=stop 
+[51/76] iq4xs_b4096 A26-I-13 r2: ✗ ext=443 TTA=149.7s total=149.9s think=4059 finish=stop 
+[52/76] iq4xs_b4096 A26-I-14 r2: ✗ ext=124 TTA=149.6s total=149.7s think=4093 finish=stop 
+[53/76] iq4xs_b4096 A26-I-15 r2: ✗ ext=144 TTA=149.9s total=150.1s think=4096 finish=stop 
+[54/76] iq4xs_b4096 A26-II-01 r2: ✓ ext=178 TTA=83.8s total=84.0s think=2303 finish=stop 
+[55/76] iq4xs_b4096 A26-II-02 r2: ✓ ext=243 TTA=150.1s total=150.3s think=4096 finish=stop 
+[56/76] iq4xs_b4096 A26-II-03 r2: ✓ ext=503 TTA=149.7s total=149.9s think=4076 finish=stop 
+Terminated
+2026-11-05T12:50:00+08:00 收到中止訊號
+2026-11-05T12:50:01+08:00 END
+2026-11-05T12:50:01+08:00 到達截止時間，iq4xs_b4096 未完成，下次接續
+2026-11-05T12:50:01+08:00 BATCH_END
+2026-11-05T12:50:01+08:00 時段結束 rc=0

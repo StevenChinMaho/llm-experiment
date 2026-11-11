@@ -1,0 +1,4 @@
+2026-11-06T23:27:35+08:00 啟動伺服器：-m /models/Qwen3.8-27B-UD-Q2_K_XL.gguf -ngl 99 -c 32768 -fa on -np 1 -ctk q8_0 -ctv q8_0 --cache-ram 0 --jinja --no-reasoning-preserve --reasoning-budget 16384 -lv 4 --port 8080 -fit off --spec-type draft-mtp --spec-draft-model /models/MTP/mtp-Qwen3.8-27B-Q4_0.gguf --spec-draft-n-max 4
+2026-11-06T23:27:37+08:00 伺服器就緒：12252 MiB
+2026-11-07T03:22:46+08:00 ALL_DONE
+2026-11-07T03:22:46+08:00 END

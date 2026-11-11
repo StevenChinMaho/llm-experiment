@@ -1,0 +1,128 @@
+[1/76] q2kxl_b1024_mtp4 A26-I-01 r1: ✓ ext=277 TTA=14.8s total=14.9s think=1024 finish=stop 
+[2/76] q2kxl_b1024_mtp4 A26-I-02 r1: ✓ ext=62 TTA=21.0s total=21.1s think=1024 finish=stop 
+[3/76] q2kxl_b1024_mtp4 A26-I-03 r1: ✓ ext=79 TTA=18.4s total=18.5s think=1024 finish=stop 
+[4/76] q2kxl_b1024_mtp4 A26-I-04 r1: ✗ ext=74 TTA=22.6s total=22.7s think=1022 finish=stop 
+[5/76] q2kxl_b1024_mtp4 A26-I-05 r1: ✓ ext=65 TTA=20.8s total=20.9s think=1024 finish=stop 
+[6/76] q2kxl_b1024_mtp4 A26-I-06 r1: ✓ ext=441 TTA=18.6s total=18.7s think=1022 finish=stop 
+[7/76] q2kxl_b1024_mtp4 A26-I-07 r1: ✗ ext=340 TTA=21.5s total=21.6s think=1024 finish=stop 
+[8/76] q2kxl_b1024_mtp4 A26-I-08 r1: ✗ ext=972 TTA=17.6s total=17.8s think=1007 finish=stop 
+[9/76] q2kxl_b1024_mtp4 A26-I-09 r1: ✗ ext=11 TTA=22.5s total=22.7s think=1021 finish=stop 
+[10/76] q2kxl_b1024_mtp4 A26-I-10 r1: ✗ ext=168 TTA=17.9s total=18.0s think=1023 finish=stop 
+[11/76] q2kxl_b1024_mtp4 A26-I-11 r1: ✓ ext=896 TTA=27.0s total=27.2s think=1021 finish=stop 
+[12/76] q2kxl_b1024_mtp4 A26-I-12 r1: ✗ ext=13 TTA=16.8s total=16.9s think=1024 finish=stop 
+[13/76] q2kxl_b1024_mtp4 A26-I-13 r1: ✗ ext=0 TTA=20.6s total=20.7s think=1013 finish=stop 
+[14/76] q2kxl_b1024_mtp4 A26-I-14 r1: ✗ ext=100 TTA=21.4s total=21.5s think=1024 finish=stop 
+[15/76] q2kxl_b1024_mtp4 A26-I-15 r1: ✗ ext=None TTA=22.8s total=117.1s think=1024 finish=length 
+[16/76] q2kxl_b1024_mtp4 A26-II-01 r1: ✓ ext=178 TTA=21.4s total=21.5s think=1023 finish=stop 
+[17/76] q2kxl_b1024_mtp4 A26-II-02 r1: ✗ ext=144 TTA=19.1s total=19.2s think=1024 finish=stop 
+[18/76] q2kxl_b1024_mtp4 A26-II-03 r1: ✗ ext=1012 TTA=18.5s total=22.7s think=1024 finish=stop 
+[19/76] q2kxl_b1024_mtp4 A26-II-04 r1: ✗ ext=37 TTA=22.2s total=22.4s think=1022 finish=stop 
+[20/76] q2kxl_b1024_mtp4 A26-II-05 r1: ✓ ext=190 TTA=18.7s total=18.7s think=1019 finish=stop 
+[21/76] q2kxl_b1024_mtp4 A26-II-06 r1: ✓ ext=50 TTA=20.8s total=104.7s think=1024 finish=length 
+[22/76] q2kxl_b1024_mtp4 A26-II-07 r1: ✗ ext=103 TTA=23.3s total=23.4s think=1024 finish=stop 
+[23/76] q2kxl_b1024_mtp4 A26-II-08 r1: ✗ ext=None TTA=20.9s total=91.3s think=1024 finish=length 
+[24/76] q2kxl_b1024_mtp4 A26-II-09 r1: ✓ ext=669 TTA=20.2s total=50.3s think=1006 finish=stop 
+[25/76] q2kxl_b1024_mtp4 A26-II-10 r1: ✗ ext=17 TTA=18.0s total=18.1s think=1024 finish=stop 
+[26/76] q2kxl_b1024_mtp4 A26-II-11 r1: ✗ ext=1 TTA=23.6s total=23.7s think=1024 finish=stop 
+[27/76] q2kxl_b1024_mtp4 A26-II-12 r1: ✗ ext=100 TTA=16.0s total=16.1s think=1024 finish=stop 
+[28/76] q2kxl_b1024_mtp4 A26-II-13 r1: ✗ ext=None TTA=25.7s total=125.0s think=1022 finish=length 
+[29/76] q2kxl_b1024_mtp4 A26-II-14 r1: ✗ ext=104 TTA=25.2s total=30.9s think=1019 finish=stop 
+[30/76] q2kxl_b1024_mtp4 A26-II-15 r1: ✗ ext=243 TTA=20.9s total=33.5s think=1011 finish=stop 
+[31/76] q2kxl_b1024_mtp4 H1 r1: ✓ ext=18 TTA=19.9s total=19.9s think=1022 finish=stop 
+[32/76] q2kxl_b1024_mtp4 H2 r1: ✗ ext=None TTA=20.2s total=20.3s think=1024 finish=stop 
+[33/76] q2kxl_b1024_mtp4 H3 r1: ✗ ext=264 TTA=17.7s total=17.7s think=1023 finish=stop 
+[34/76] q2kxl_b1024_mtp4 H4 r1: ✗ ext={'length': 6, 'count': 4} TTA=18.7s total=18.9s think=1024 finish=stop 
+[35/76] q2kxl_b1024_mtp4 H5 r1: ✓ ext={'person': '乙', 'drink': '茶'} TTA=16.3s total=31.6s think=1024 finish=stop 
+[36/76] q2kxl_b1024_mtp4 H6 r1: ✓ ext={'distance': 16, 'count': 2} TTA=17.7s total=17.8s think=1024 finish=stop 
+[37/76] q2kxl_b1024_mtp4 H7 r1: ✓ ext=533 TTA=10.9s total=11.0s think=517 finish=stop 
+[38/76] q2kxl_b1024_mtp4 H8 r1: ✓ ext=def evaluate(s):
+    n = len(s TTA=18.2s total=24.7s think=1022 finish=stop 
+[39/76] q2kxl_b1024_mtp4 A26-I-01 r2: ✓ ext=277 TTA=14.1s total=14.2s think=799 finish=stop 
+[40/76] q2kxl_b1024_mtp4 A26-I-02 r2: ✓ ext=62 TTA=22.6s total=27.8s think=1023 finish=stop 
+[41/76] q2kxl_b1024_mtp4 A26-I-03 r2: ✗ ext=341 TTA=21.4s total=21.6s think=1024 finish=stop 
+[42/76] q2kxl_b1024_mtp4 A26-I-04 r2: ✗ ext=63 TTA=22.7s total=22.9s think=1024 finish=stop 
+[43/76] q2kxl_b1024_mtp4 A26-I-05 r2: ✓ ext=65 TTA=19.2s total=19.3s think=1024 finish=stop 
+[44/76] q2kxl_b1024_mtp4 A26-I-06 r2: ✓ ext=441 TTA=17.8s total=17.9s think=1024 finish=stop 
+[45/76] q2kxl_b1024_mtp4 A26-I-07 r2: ✗ ext=331 TTA=21.6s total=21.8s think=1022 finish=stop 
+[46/76] q2kxl_b1024_mtp4 A26-I-08 r2: ✗ ext=756 TTA=18.0s total=18.2s think=1010 finish=stop 
+[47/76] q2kxl_b1024_mtp4 A26-I-09 r2: ✗ ext=35 TTA=19.3s total=19.5s think=1024 finish=stop 
+[48/76] q2kxl_b1024_mtp4 A26-I-10 r2: ✗ ext=245 TTA=20.3s total=20.4s think=1024 finish=stop 
+[49/76] q2kxl_b1024_mtp4 A26-I-11 r2: ✗ ext=None TTA=26.2s total=122.2s think=1024 finish=length 
+[50/76] q2kxl_b1024_mtp4 A26-I-12 r2: ✗ ext=5 TTA=24.1s total=24.2s think=1024 finish=stop 
+[51/76] q2kxl_b1024_mtp4 A26-I-13 r2: ✓ ext=39 TTA=19.3s total=27.7s think=1014 finish=stop 
+[52/76] q2kxl_b1024_mtp4 A26-I-14 r2: ✗ ext=34 TTA=21.6s total=21.7s think=1024 finish=stop 
+[53/76] q2kxl_b1024_mtp4 A26-I-15 r2: ✗ ext=None TTA=21.8s total=120.2s think=1024 finish=length 
+[54/76] q2kxl_b1024_mtp4 A26-II-01 r2: ✓ ext=178 TTA=21.0s total=21.0s think=1024 finish=stop 
+[55/76] q2kxl_b1024_mtp4 A26-II-02 r2: ✗ ext=3 TTA=22.6s total=22.6s think=1024 finish=stop 
+[56/76] q2kxl_b1024_mtp4 A26-II-03 r2: ✗ ext=None TTA=22.3s total=108.1s think=1014 finish=length 
+[57/76] q2kxl_b1024_mtp4 A26-II-04 r2: ✓ ext=279 TTA=21.5s total=34.0s think=1018 finish=stop 
+[58/76] q2kxl_b1024_mtp4 A26-II-05 r2: ✓ ext=190 TTA=18.7s total=86.8s think=1023 finish=length 
+[59/76] q2kxl_b1024_mtp4 A26-II-06 r2: ✗ ext=0 TTA=20.6s total=100.5s think=1024 finish=length 
+[60/76] q2kxl_b1024_mtp4 A26-II-07 r2: ✓ ext=754 TTA=23.1s total=40.3s think=1023 finish=stop 
+[61/76] q2kxl_b1024_mtp4 A26-II-08 r2: ✗ ext=None TTA=20.9s total=92.4s think=1024 finish=length 
+[62/76] q2kxl_b1024_mtp4 A26-II-09 r2: ✗ ext=None TTA=20.1s total=93.0s think=1016 finish=length 
+[63/76] q2kxl_b1024_mtp4 A26-II-10 r2: ✗ ext=None TTA=23.8s total=107.8s think=1021 finish=length 
+[64/76] q2kxl_b1024_mtp4 A26-II-11 r2: ✗ ext=0 TTA=23.4s total=102.3s think=1024 finish=length 
+[65/76] q2kxl_b1024_mtp4 A26-II-12 r2: ✗ ext=None TTA=21.8s total=99.4s think=1024 finish=length 
+[66/76] q2kxl_b1024_mtp4 A26-II-13 r2: ✗ ext=41 TTA=26.4s total=26.6s think=1021 finish=stop 
+[67/76] q2kxl_b1024_mtp4 A26-II-14 r2: ✗ ext=24 TTA=24.6s total=24.8s think=1023 finish=stop 
+[68/76] q2kxl_b1024_mtp4 A26-II-15 r2: ✗ ext=882 TTA=21.5s total=24.4s think=1020 finish=stop 
+[69/76] q2kxl_b1024_mtp4 H1 r2: ✗ ext=34 TTA=22.7s total=22.8s think=1022 finish=stop 
+[70/76] q2kxl_b1024_mtp4 H2 r2: ✗ ext={'possible': False, 'n': 8150} TTA=18.3s total=18.6s think=1024 finish=stop 
+[71/76] q2kxl_b1024_mtp4 H3 r2: ✓ ext=288 TTA=17.1s total=17.2s think=1024 finish=stop 
+[72/76] q2kxl_b1024_mtp4 H4 r2: ✗ ext=None TTA=19.6s total=19.8s think=1019 finish=stop 
+[73/76] q2kxl_b1024_mtp4 H5 r2: ✓ ext={'person': '乙', 'drink': '茶'} TTA=20.0s total=96.0s think=1024 finish=stop 
+[74/76] q2kxl_b1024_mtp4 H6 r2: ✗ ext=None TTA=19.6s total=19.8s think=1024 finish=stop 
+[75/76] q2kxl_b1024_mtp4 H7 r2: ✓ ext=533 TTA=9.5s total=9.5s think=529 finish=stop 
+[76/76] q2kxl_b1024_mtp4 H8 r2: ✗ ext=def evaluate(s: str) -> int:
+  TTA=24.5s total=33.0s think=1022 finish=stop 
+資料來源：`/home/ubuntukururinpa/e4/e4_main_q2kxl_mtp4/q2kxl_b1024_mtp4/results.jsonl`（76 筆）。答對率附 Wilson 95% 信賴區間。
+
+| 條件 | 題數×次數 | 答對率 | 95% CI | 擷取失敗 | 截斷 | 平均思考 chunk | 平均 TTA (s) | 平均總耗時 (s) |
+|---|---:|---:|---|---:|---:|---:|---:|---:|
+| q2kxl_b1024_mtp4 | 76 | 35.5% | [25.7%, 46.7%] | 13 | 14 | 1006 | 20.4 | 38.5 |
+
+各題答對次數（條件 × 題號）：
+
+| 題號 | q2kxl_b1024_mtp4 |
+|---|---:|
+| A26-I-01 | 2/2 |
+| A26-I-02 | 2/2 |
+| A26-I-03 | 1/2 |
+| A26-I-04 | 0/2 |
+| A26-I-05 | 2/2 |
+| A26-I-06 | 2/2 |
+| A26-I-07 | 0/2 |
+| A26-I-08 | 0/2 |
+| A26-I-09 | 0/2 |
+| A26-I-10 | 0/2 |
+| A26-I-11 | 1/2 |
+| A26-I-12 | 0/2 |
+| A26-I-13 | 1/2 |
+| A26-I-14 | 0/2 |
+| A26-I-15 | 0/2 |
+| A26-II-01 | 2/2 |
+| A26-II-02 | 0/2 |
+| A26-II-03 | 0/2 |
+| A26-II-04 | 1/2 |
+| A26-II-05 | 2/2 |
+| A26-II-06 | 1/2 |
+| A26-II-07 | 1/2 |
+| A26-II-08 | 0/2 |
+| A26-II-09 | 1/2 |
+| A26-II-10 | 0/2 |
+| A26-II-11 | 0/2 |
+| A26-II-12 | 0/2 |
+| A26-II-13 | 0/2 |
+| A26-II-14 | 0/2 |
+| A26-II-15 | 0/2 |
+| H1 | 1/2 |
+| H2 | 0/2 |
+| H3 | 1/2 |
+| H4 | 0/2 |
+| H5 | 2/2 |
+| H6 | 1/2 |
+| H7 | 2/2 |
+| H8 | 1/2 |
+
+wrote /home/ubuntukururinpa/e4/e4_main_q2kxl_mtp4/q2kxl_b1024_mtp4/results_summary.md
