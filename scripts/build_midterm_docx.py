@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 report/midterm/*.md 轉成期中計畫書 Word 檔（docs/report-spec.md 的規格）。
+"""把 report/midterm/*.md 轉成期中計畫書 Word 檔（加 --final 則把 report/final/*.md 轉成期末報告書）（docs/report-spec.md 的規格）。
 
 - 中文標楷體、英文與符號 Times New Roman（東亞字型用 w:eastAsia 設定）；邊界上下左右 1.2 cm
 - 封面 → 目錄（TOC 欄位，由 scripts/count_pages.ps1 用 Word 更新）→ 正文；頁尾頁碼
@@ -120,6 +120,15 @@ def table(doc, rows, a):
             if i == 0:
                 sh = OxmlElement("w:shd"); sh.set(qn("w:val"), "clear"); sh.set(qn("w:fill"), "E7E6E3")
                 cell._tc.get_or_add_tcPr().append(sh)
+    if a.final:   # 期末：欄寬依內容長度分配（期中已繳交，維持原本的等寬以免改變版面）
+        def w(s):
+            s = re.sub(r"\*\*|`", "", s)
+            return sum(2 if ord(ch) > 0x2E80 else 1 for ch in s)
+        weight = [min(max(max((w(r[j]) if j < len(r) else 0) for r in cells), 9), 44) for j in range(ncol)]
+        t.autofit = False
+        for j in range(ncol):
+            for c in t.columns[j].cells:
+                c.width = Cm(18.6 * weight[j] / sum(weight))
     for ri, row in enumerate(t.rows):
         trpr = row._tr.get_or_add_trPr()
         cs = OxmlElement("w:cantSplit"); trpr.append(cs)
@@ -133,7 +142,7 @@ def image(doc, caption, path, a):
     full = os.path.normpath(os.path.join(MD_DIR, path))
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.keep_with_next = True; p.paragraph_format.space_after = Pt(0)
-    width = Cm(13.5) if "architecture" in path else Cm(17.5)
+    width = Cm(13.5) if "architecture" in path else Cm(12) if "acc_vs_budget" in path else Cm(17.5)
     p.add_run().add_picture(full, width=width)
     c = doc.add_paragraph(); add_inline(c, caption, a.size - 1, bold=True)
     para_format(c, a, indent_first=False, space_after=6, align=WD_ALIGN_PARAGRAPH.CENTER)
@@ -155,7 +164,7 @@ def convert(doc, md, a):
         m = re.match(r"^(#{1,3}) (.*)", line)
         if m:
             level, text = len(m.group(1)), m.group(2)
-            new_page = (level == 1 and text.startswith("二、")) or (level == 2 and text.startswith("2. 預計"))
+            new_page = (level == 1 and (text.startswith("二、") or text == "參考文獻")) or (level == 2 and text.startswith("2. 預計"))
             heading(doc, text, level, a, new_page); i += 1; continue
         m = re.match(r"^!\[(.*)\]\((.*)\)$", line)
         if m:
@@ -191,15 +200,23 @@ def convert(doc, md, a):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--out", default=os.path.join(MD_DIR, "build", "midterm.docx"))
+    ap.add_argument("--final", action="store_true", help="產生期末報告書（report/final/）")
+    ap.add_argument("--out")
     ap.add_argument("--size", type=float, default=12)
     ap.add_argument("--spacing", type=float, default=1.5)
     ap.add_argument("--title", default="消費級 GPU 上本地大型語言模型之推論速度、記憶體與品質權衡分析")
     ap.add_argument("--member", action="append", help="組員「學號 姓名」，可重複；未指定時讀 report/cover.json")
     ap.add_argument("--course", default="人工智慧")
     ap.add_argument("--teacher")
-    ap.add_argument("--date", default="2026 年 11 月")
+    ap.add_argument("--date")
     a = ap.parse_args()
+    global MD_DIR, FILES
+    if a.final:
+        MD_DIR = os.path.join(ROOT, "report", "final")
+        FILES = ["01-methods.md", "02-results.md", "99-references.md"]
+    kind = "期末報告書（Final Project）" if a.final else "期中研究計畫書（Project Proposal）"
+    a.out = a.out or os.path.join(MD_DIR, "build", "final.docx" if a.final else "midterm.docx")
+    a.date = a.date or ("2026 年 12 月" if a.final else "2026 年 11 月")
     # 組員姓名與學號放在不進 git 的 report/cover.json：{"teacher": "...", "members": ["學號 姓名", ...]}
     cover = os.path.join(MD_DIR, "..", "cover.json")
     cfg = json.load(open(cover, encoding="utf-8")) if os.path.exists(cover) else {}
@@ -227,7 +244,7 @@ def main():
     # 封面
     for _ in range(8):
         doc.add_paragraph()
-    p = doc.add_paragraph(); add_inline(p, "人工智慧　期中研究計畫書（Project Proposal）", a.size + 4, bold=True)
+    p = doc.add_paragraph(); add_inline(p, "人工智慧　" + kind, a.size + 4, bold=True)
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.add_paragraph()
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -261,7 +278,7 @@ def main():
     # 文件中繼資料：作者取自 report/cover.json 的 "author"（不進 git）
     cp = doc.core_properties
     cp.author = cp.last_modified_by = cfg.get("author", "")
-    cp.title = a.title; cp.subject = "人工智慧 期中研究計畫書"; cp.comments = ""; cp.keywords = ""
+    cp.title = a.title; cp.subject = "人工智慧 " + kind.split("（")[0]; cp.comments = ""; cp.keywords = ""
     cp.created = cp.modified = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0); cp.revision = 1   # 預設範本的建立日期是 2013 年
     doc.save(a.out)
     print("wrote", a.out)
