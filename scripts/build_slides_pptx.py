@@ -133,6 +133,20 @@ def picture(slide, name, x, y, h=None, w=None, center=False):
     return pic
 
 
+def slide_number(slide):
+    """右下角頁碼：PowerPoint 的 slidenum 欄位，增刪投影片時自動更新。"""
+    s = slide.shapes.add_textbox(Inches(8.9), Inches(5.22), Inches(0.6), Inches(0.3))
+    s.name = "slide number"
+    tf = s.text_frame
+    tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+    p = tf.paragraphs[0]; p.alignment = PP_ALIGN.RIGHT
+    fld = etree.SubElement(p._p, qn("a:fld"), id="{B6F15528-21DE-4FAA-801E-634DDDAF4B2B}", type="slidenum")
+    rpr = etree.SubElement(fld, qn("a:rPr"), lang="en-US", sz="1000", b="0")
+    sf = etree.SubElement(rpr, qn("a:solidFill")); etree.SubElement(sf, qn("a:srgbClr"), val=ICE)
+    etree.SubElement(rpr, qn("a:latin"), typeface=BODY_LATIN)
+    etree.SubElement(fld, qn("a:t")).text = str(len(slide.part.package.presentation_part.presentation.slides))
+
+
 def content_slide(prs, layout, eyebrow, title, notes):
     s = prs.slides.add_slide(layout)
     s.background.fill.solid(); s.background.fill.fore_color.rgb = rgb(NAVY)
@@ -141,6 +155,7 @@ def content_slide(prs, layout, eyebrow, title, notes):
     fill_tf(t.text_frame, [title], 24, MINT, True, PP_ALIGN.CENTER, 0, latin="Bebas Neue")
     tb(s, 0.79, 0.16, 8.43, 0.3, [eyebrow], 11, ICE, True, PP_ALIGN.CENTER, name="eyebrow")
     s.notes_slide.notes_text_frame.text = notes
+    slide_number(s)
     return s
 
 
